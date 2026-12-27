@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Credit Card Fraud Detection
 
 Detecting fraudulent credit card transactions in a severely imbalanced dataset (0.17% fraud rate).
@@ -192,3 +193,7 @@ Accuracy is misleading for fraud detection. A leak-free pipeline with time-based
 3. Carcillo, F., Dal Pozzolo, A., Le Borgne, Y.-A., Caelen, O., Mazzer, Y., & Bontempi, G. (2018). Scarff: a scalable framework for streaming credit card fraud detection with Spark. *Information Fusion*, 41, 182–194.
 4. Lebichot, B., Le Borgne, Y.-A., He, L., Oblé, F., & Bontempi, G. (2019). Deep-Learning Domain Adaptation Techniques for Credit Cards Fraud Detection. *INNSBDDL*.
 5. Le Borgne, Y.-A., & Bontempi, G. *Reproducible Machine Learning for Credit Card Fraud Detection — Practical Handbook.*
+=======
+# credit-card-fraud-detection
+Leak-free credit card fraud detection with cost-optimised thresholds, SHAP explainability and a FastAPI scoring endpoint.
+>>>>>>> 012ed56aee26de6bca117418ee8324855923f9ca
